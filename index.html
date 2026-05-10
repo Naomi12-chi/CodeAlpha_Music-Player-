@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="setup-screen">
+
+    <div class="setup-card">
+      <h1>Welcome </h1>
+      <p>Enter your name to continue</p>
+
+      <input
+        type="text"
+        id="name-input"
+        placeholder="Enter your name"
+      />
+
+      <button id="save-name">
+        Continue
+      </button>
+    </div>
+
+  </div>
+  <div id="music-player">
+    <div id="greeting">
+      <h2 id="hello-user">Hello, User </h2>
+      <p>Enjoy your music</p>
+    </div>
+    <div id="now-playing">
+
+      <img
+        id="cover"
+        src=""
+        alt="Album Cover"
+      />
+
+      <h2 id="title">Song Title</h2>
+      <p id="artist">Artist Name</p>
+
+    </div>
+    <audio id="audio"></audio>
+    <div id="controls">
+
+      <button id="prev">
+        ⏮
+      </button>
+
+      <button id="play">
+        Play
+      </button>
+
+      <button id="next">
+        ⏭
+      </button>
+
+    </div>
+    <div id="progress-container">
+
+      <span id="current-time">0:00</span>
+
+      <div id="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <span id="duration">0:00</span>
+
+    </div>
+    <div id="local-files">
+
+      <input
+        type="file"
+        id="file-input"
+        accept="audio/*"
+        multiple
+      />
+
+    </div>
+    <div id="playlist"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
