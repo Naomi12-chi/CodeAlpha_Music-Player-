@@ -6,7 +6,6 @@ const nextPlay = document.getElementById("next");
 const songTitle = document.getElementById("title");
 const songArtist = document.getElementById("artist");
 const cover = document.getElementById("cover");
-
 const currentTimeEl = document.getElementById("current-time");
 const durationEl = document.getElementById("duration");
 
