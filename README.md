@@ -1,26 +1,30 @@
 # CodeAlpha_Music-Player-
-#  Music Player App
+# 🎵 Music Player App
 
-A responsive and interactive music player built with HTML, CSS, and JavaScript. The application allows users to play songs, pause audio, skip tracks, view album covers, and enjoy a smooth music experience with a clean user interface and even access their local files.
+A responsive and interactive music player built with **HTML, CSS, and JavaScript** that allows users to play songs, pause audio, skip tracks, and enjoy an engaging music experience with dynamic album covers and personalized interaction.
 
-##  Features
+## 🚀 Live Demo
+
+👉 Live Site: https://naomi12-chi.github.io/CodeAlpha_Music-Player-/
+
+## ✨ Features
 
 - Play and pause music
-- Next and previous track controls
+- Next and previous song controls
 - Dynamic album cover display
 - Song title and artist information
-- Progress bar update
-- Responsive design for desktop and mobile
-- Personalized greeting feature
+- Personalized user greeting
 - Local audio file integration
+- Responsive design for desktop and mobile devices
+- Interactive and clean user interface
 
-## 🛠️ Built With
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (Vanilla JS)
 
-##  Project Structure
+## 📂 Project Structure
 
 ```text
 music-player/
@@ -29,3 +33,19 @@ music-player/
 │── script.js
 │── audio/
 │── images/
+```
+
+##  What I Learned
+
+This project helped me strengthen my understanding of:
+
+- DOM Manipulation
+- JavaScript Audio API
+- Event Handling
+- Working with local assets (audio & images)
+- Git and GitHub deployment
+- Responsive UI dev##
+
+##  Author
+
+**Naomi Omoba**
